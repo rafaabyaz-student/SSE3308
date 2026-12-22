@@ -5,7 +5,7 @@
   "compatibility_date": "2026-12-22",
   "d1_databases": [
     {
-      "binding": "student_db",
+      "binding": "DB",
       "database_name": "student-db",
       "database_id": "5bfc31e4-f230-40b3-9a10-20f6f5acdb8b"
     }
